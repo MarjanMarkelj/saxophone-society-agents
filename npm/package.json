@@ -1,0 +1,50 @@
+{
+  "name": "saxsoc-public-info",
+  "version": "0.4.0",
+  "description": "Client, CLI and MCP bridge for the public API of the Saxophone Society by Marjan Markelj: saxophone programs for adults, workshops, articles and all 33 saxophone fingerings. No API key.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "saxsoc": "bin/saxsoc.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "saxophone",
+    "saxophon",
+    "mcp",
+    "model-context-protocol",
+    "ai-agent",
+    "cli",
+    "api-client",
+    "fingering-chart",
+    "music-education"
+  ],
+  "homepage": "https://marjanmarkelj.de/ki-dokumentation/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MarjanMarkelj/saxophone-society-agents.git",
+    "directory": "npm"
+  },
+  "bugs": {
+    "url": "https://marjanmarkelj.de/kontakt/"
+  },
+  "author": "Marjan Markelj (https://marjanmarkelj.de)",
+  "license": "MIT"
+}

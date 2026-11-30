@@ -18,6 +18,12 @@ MCP server, for example in Claude Code:
 claude mcp add --transport http saxsoc https://marjanmarkelj.de/wp-json/saxsoc/v1/mcp
 ```
 
+Client, command line tool and MCP bridge over stdio (npm, folder [`npm/`](npm/)):
+
+```
+npx saxsoc-public-info programs
+```
+
 The repository is also an [Agent Plugin](https://agent-plugins.org) (`plugin.json`, `mcp.json`, `skills/`).
 
 ## Contents
@@ -29,6 +35,7 @@ The repository is also an [Agent Plugin](https://agent-plugins.org) (`plugin.jso
 | [`skills/saxsoc-public-info/SKILL.md`](skills/saxsoc-public-info/SKILL.md) | Agent skill, identical to https://marjanmarkelj.de/SKILL.md |
 | [`plugin.json`](plugin.json), [`mcp.json`](mcp.json) | Agent Plugin manifest and MCP servers |
 | [`.mcp.json`](.mcp.json), [`.cursor/mcp.json`](.cursor/mcp.json) | MCP servers for Claude Code and Cursor |
+| [`npm/`](npm/) | npm package `saxsoc-public-info`: client, CLI `saxsoc` and MCP bridge over stdio |
 
 ## Links
 
@@ -36,6 +43,7 @@ The repository is also an [Agent Plugin](https://agent-plugins.org) (`plugin.jso
 - OpenAPI: https://marjanmarkelj.de/wp-json/saxsoc/v1/openapi
 - llms.txt: https://marjanmarkelj.de/llms.txt
 - MCP Registry: `de.marjanmarkelj/saxsoc-public-info`
+- npm: https://www.npmjs.com/package/saxsoc-public-info
 
 ## Auf Deutsch
 
