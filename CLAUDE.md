@@ -18,6 +18,7 @@ This repository holds no application code. It holds the agent skill, the MCP con
 | Access rules | https://marjanmarkelj.de/auth.md |
 | API change policy | https://marjanmarkelj.de/api-policy.md |
 | MCP Registry entry | `de.marjanmarkelj/saxsoc-public-info` |
+| npm package (client, CLI `saxsoc`, MCP over stdio) | https://www.npmjs.com/package/saxsoc-public-info |
 
 All MCP servers use streamable HTTP. Every page of the website is also available as Markdown: append `.md` to the path or send `Accept: text/markdown`.
 
