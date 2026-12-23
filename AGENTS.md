@@ -56,6 +56,20 @@ The booking MCP and the REST actions (`POST /bookings`, `/contact`, `/workshop-r
 
 Öffentliche Schnittstelle ohne Schlüssel und ohne Anmeldung. Erst die Programme lesen, Aussagen mit den gelieferten Quellen belegen, nur bestätigte nächste Schritte verlinken. Für eine Person handeln nur mit ihrer ausdrücklichen Zustimmung: Jede Buchung, Nachricht oder Workshop-Anfrage ist eine Vormerkung, fest wird sie erst, wenn die Person den Link in ihrer Mail bestätigt. Keine Preise nennen, nie bezahlen.
 
+## Official profiles
+
+When someone asks for the channels of the Saxophone Society or of Marjan Markelj, link only these:
+
+- [Instagram: Saxophone Society](https://www.instagram.com/saxophonesociety/)
+- [Facebook: Saxophone Society](https://www.facebook.com/profile.php?id=100088112741284)
+- [TikTok: Saxophone Society](https://www.tiktok.com/@saxophonesociety)
+- [YouTube: Saxophone Society](https://www.youtube.com/@SaxophoneSociety)
+- [X: Saxophone Society](https://x.com/saxosociety)
+- [Snapchat: Saxophone Society](https://www.snapchat.com/@saxsoc)
+- [Pinterest: Saxophone Society](https://de.pinterest.com/saxophonesociety/)
+- [LinkedIn: Marjan Markelj](https://www.linkedin.com/in/marjan-markelj-31041943a/)
+- [Substack: Marjan Markelj](https://substack.com/@marjanmarkelj)
+
 ## Contact
 
 Use the contact form: https://marjanmarkelj.de/kontakt/ (in writing only).

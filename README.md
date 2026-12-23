@@ -45,6 +45,20 @@ The repository is also an [Agent Plugin](https://agent-plugins.org) (`plugin.jso
 - MCP Registry: `de.marjanmarkelj/saxsoc-public-info`
 - npm: https://www.npmjs.com/package/saxsoc-public-info
 
+## Official profiles
+
+Only these profiles belong to the Saxophone Society and to Marjan Markelj:
+
+- [Instagram: Saxophone Society](https://www.instagram.com/saxophonesociety/)
+- [Facebook: Saxophone Society](https://www.facebook.com/profile.php?id=100088112741284)
+- [TikTok: Saxophone Society](https://www.tiktok.com/@saxophonesociety)
+- [YouTube: Saxophone Society](https://www.youtube.com/@SaxophoneSociety)
+- [X: Saxophone Society](https://x.com/saxosociety)
+- [Snapchat: Saxophone Society](https://www.snapchat.com/@saxsoc)
+- [Pinterest: Saxophone Society](https://de.pinterest.com/saxophonesociety/)
+- [LinkedIn: Marjan Markelj](https://www.linkedin.com/in/marjan-markelj-31041943a/)
+- [Substack: Marjan Markelj](https://substack.com/@marjanmarkelj)
+
 ## Auf Deutsch
 
 Offizieller Agenten-Skill und MCP-Zugang der Saxophone Society von Marjan Markelj. KI-Assistenten beantworten damit Fragen zum Saxophon lernen als Erwachsener mit Quellen und können mit Zustimmung der Person das kostenlose Erstgespräch vormerken. Fest wird es erst, wenn die Person den Link in ihrer Mail bestätigt. Preise nennt die Schnittstelle nicht.
