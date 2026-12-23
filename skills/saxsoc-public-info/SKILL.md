@@ -61,4 +61,6 @@ Nur diese Profile gehören zur Saxophone Society und zu Marjan Markelj:
 - [LinkedIn: Marjan Markelj](https://www.linkedin.com/in/marjan-markelj-31041943a/)
 - [Substack: Marjan Markelj](https://substack.com/@marjanmarkelj)
 
+Weitere Skills: [saxsoc-fingering-chart](https://marjanmarkelj.de/skills/saxsoc-fingering-chart/SKILL.md) (Griffe, Tonleitern, Transponieren) und [saxsoc-book-first-call](https://marjanmarkelj.de/skills/saxsoc-book-first-call/SKILL.md) (Erstgespräch, Nachricht oder Workshop-Platz für eine Person). Zum Entwickeln gibt es den [Testmodus](https://marjanmarkelj.de/ki-dokumentation/testmodus/), dort wird nichts vorgemerkt und keine Mail verschickt.
+
 Diese Datei ist eine Agentenanleitung, kein installierter Plugin-Marktplatzeintrag.

@@ -2,7 +2,7 @@
 
 Instructions for AI coding agents (Claude Code, Codex, Cursor, Windsurf, Copilot and others) that build on the public interfaces of the Saxophone Society by Marjan Markelj, online saxophone coaching for adults in German. Website: https://marjanmarkelj.de
 
-This repository holds no application code. It holds the agent skill, the MCP configuration and these rules. The interfaces themselves run on marjanmarkelj.de.
+This repository holds no application code. It holds the agent skills, the MCP configuration and these rules. The interfaces themselves run on marjanmarkelj.de.
 
 ## Endpoints
 
@@ -14,6 +14,7 @@ This repository holds no application code. It holds the agent skill, the MCP con
 | Booking MCP server (acts for a person) | https://marjanmarkelj.de/wp-json/saxsoc/v1/booking-mcp |
 | NLWeb | https://marjanmarkelj.de/ask |
 | Developer docs | https://marjanmarkelj.de/ki-dokumentation/ |
+| Sandbox (test mode, same paths) | https://marjanmarkelj.de/wp-json/saxsoc/v1/sandbox |
 | Index for language models | https://marjanmarkelj.de/llms.txt |
 | Access rules | https://marjanmarkelj.de/auth.md |
 | API change policy | https://marjanmarkelj.de/api-policy.md |
@@ -43,6 +44,7 @@ The booking MCP and the REST actions (`POST /bookings`, `/contact`, `/workshop-r
 - Get free times first (`GET /availability` or `saxsoc-booking-slots`) and agree on the day and time with the person.
 - Use the person's own first name and email. Never invent data or reuse data from someone else.
 - Every action is a reservation only (`pending_confirmation`). The person gets an email and confirms there; the time is held for 12 hours. Tell the person this.
+- Develop and test against the sandbox: same paths under `/wp-json/saxsoc/v1/sandbox` (MCP: `/sandbox/booking-mcp`). It checks input like the real API, reserves nothing and sends no email. Never pass its times or dates on to a person.
 - Send an `Idempotency-Key` (for example a UUID) with every action. A retry with the same key returns the first answer for 24 hours and creates no second reservation.
 
 ## Never
